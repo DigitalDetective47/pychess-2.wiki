@@ -1,0 +1,1 @@
+Welcome to the PyChess&nbsp;2 wiki! To get started, click a tab on the right!
